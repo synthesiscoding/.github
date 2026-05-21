@@ -1,0 +1,3 @@
+# Org-wide GitHub Sponsors defaults for synthesiscoding repositories.
+# Any individual repo can override by adding its own .github/FUNDING.yml.
+github: [rajivpant]
